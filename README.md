@@ -137,10 +137,6 @@ For the drones, **DJI** is the dominant supplier of commercial drones, and its M
 
 All of these suppliers have existing relationships with Walmart's global sourcing organization, and all have the capacity to scale to Walmart's volume. The recommended procurement strategy is to dual-source each subsystem between a Chinese supplier and a North American or European supplier, which provides supply-chain resilience and gives Walmart leverage in price negotiations. The Chinese suppliers should be required to meet Walmart's responsible sourcing standards, including audits for labor practices and environmental compliance, and to provide full traceability of critical components.
 
-## Conclusion
-
-This manual has described a program that transforms Walmart's existing shopping cart fleet into an intelligent, networked, and revenue-generating asset, supported by a Cart Hub that automates cleaning, charging, and module exchange; an in-store automation troop that handles stocking, unloading, and meal preparation; environmental systems for parking lot and store cleaning; and an AI toy ecosystem that extends Walmart's brand into the home. The program is technically feasible with today's components, economically justified with a payback period of under three years, and manufacturable at scale with qualified Chinese supply-chain partners. The next step is a pilot deployment at three supercenters, followed by a staged rollout across the chain.
-
 # Volume III: Product Lines and the Media AI Production System
 
 ## Chapter 9: The Customer-Facing Toy Product Family — A Multi-Root Design
@@ -209,6 +205,11 @@ The products described in Chapter 9 rely heavily on the mature capabilities of C
 
 **Procurement Strategy Recommendations.** For products directly facing children (figures, theatres, walking robots), priority should be given to factories already certified by ICTI (International Council of Toy Industries), and they should be required to provide Material Safety Data Sheets and third-party laboratory test reports for phthalates and heavy metals. For electronic modules, suppliers should be required to provide pre-testing support for FCC and CE certification. All Chinese suppliers should be brought into Walmart's existing responsible-sourcing audit system, including SMETA or equivalent social-compliance audits. A dual-source strategy is recommended for key categories (such as Hot Wheels car electronics and walking robot servos): one Chinese supplier and one backup supplier in Southeast Asia or Mexico, to address tariff or geopolitical risk.
 
+## Conclusion
+
+This manual has described a program that transforms Walmart's existing shopping cart fleet into an intelligent, networked, and revenue-generating asset, supported by a Cart Hub that automates cleaning, charging, and module exchange; an in-store automation troop that handles stocking, unloading, and meal preparation; environmental systems for parking lot and store cleaning; and an AI toy ecosystem that extends Walmart's brand into the home. The program is technically feasible with today's components, economically justified with a payback period of under three years, and manufacturable at scale with qualified Chinese supply-chain partners. The next step is a pilot deployment at three supercenters, followed by a staged rollout across the chain.
+
 ## Supplementary Conclusion
 
 The product family and MAP system described in this volume transform Walmart's toy business from "goods on a shelf" into a "continuously serviced ecosystem." The five roots cover the price and interest range from age 3 to adult collectors, while MAP, as a safe, controllable, and offline-capable content engine, provides the entire ecosystem with a sustainable content supply and regulatory compliance assurance. Unlike the "AI toys" on the market that hastily embed general-purpose chatbots, this design places AI in the back-end content production and rule-orchestration position rather than in the position of a conversational partner in front of the child. This architectural choice is both safe and commercially sustainable: it enables Walmart to provide sufficiently rich and dynamic interactive experiences without bearing open-ended generative risk. The maturity of the Chinese supply chain is sufficient to support this product family's competitiveness in cost and quality, while the dual-source strategy and compliance reviews provide resilience for scaled deployment.
+
